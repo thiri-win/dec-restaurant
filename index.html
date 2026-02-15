@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant</title>
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- slick -->
+    <link rel="stylesheet" href="slick-1.8.1/slick/slick.css">
+    <link rel="stylesheet" href="slick-1.8.1/slick/slick-theme.css">
+    <!-- custom -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <a href="#home" class="logo">La Petite<span class="accent">.</span></a>
+                <button class="nav-toggle" aria-controls="nav-menu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#chef">Chef</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <img src="gallery/home.jpg" alt="">
+            <div class="home-content">
+                <h1>Welcome to <span>La Petite</span></h1>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Optio assumenda consectetur, obcaecati dolor doloribus soluta vel, in numquam incidunt ad minima itaque adipisci iusto perspiciatis nostrum dignissimos ex expedita recusandae!</p>
+                <a href="#menu" class="btn">check Menu</a>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container about-grid">
+                <div class="about-img">
+                    <img src="gallery/about.jpg" alt="Interior of restaurant" loading="lazy">
+                </div>
+                <div class="about-content">
+                    <h2>The best food in town at one of the best locations!!!</h2>
+                    <p>Experience a curated menu crafted from seasonal, locally sourced ingredients. Our chefs combine classic techniques with modern flair to create dishes that delight every sense.</p>
+                    <p>Whether you're joining us for a quiet dinner, a family celebration, or a casual lunch, our warm atmosphere and attentive service make every visit memorable.</p>
+                    <a href="#contact" class="btn">Book a Table</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container">
+                <h2 class="section-title">Our Services</h2>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3>Fresh Ingredients</h3>
+                        <p>We source seasonal produce from local farmers to ensure peak flavor in every dish.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M3 12h18M12 3v18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3>Private Events</h3>
+                        <p>Host memorable gatherings with customizable menus and dedicated staff support.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" />
+                            </svg>
+                        </div>
+                        <h3>Catering</h3>
+                        <p>Professional catering for events of any size, with on-site setup and service options.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <h3>Online Ordering</h3>
+                        <p>Order ahead through our website for quick pickup or local delivery.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu">
+            <div class="container">
+                <h2 class="section-title">Our Menu</h2>
+                <div class="menu-grid">
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Truffle Mushroom Risotto</h3><span class="price">$18</span>
+                        </div>
+                        <p class="ingredients">Arborio rice, wild mushrooms, black truffle, parmesan</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Seared Salmon</h3><span class="price">$22</span>
+                        </div>
+                        <p class="ingredients">Pan-seared salmon, lemon butter, seasonal vegetables</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Herb-Crusted Chicken</h3><span class="price">$16</span>
+                        </div>
+                        <p class="ingredients">Free-range chicken, herb crust, roasted potatoes</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Classic Beef Burger</h3><span class="price">$14</span>
+                        </div>
+                        <p class="ingredients">Angus beef, cheddar, lettuce, tomato, house sauce</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Quinoa & Avocado Salad</h3><span class="price">$12</span>
+                        </div>
+                        <p class="ingredients">Quinoa, avocado, cherry tomatoes, citrus vinaigrette</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Pasta Pomodoro</h3><span class="price">$13</span>
+                        </div>
+                        <p class="ingredients">Spaghetti, San Marzano tomatoes, basil, olive oil</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Lamb Shank</h3><span class="price">$24</span>
+                        </div>
+                        <p class="ingredients">Slow-braised lamb, rosemary jus, mashed root vegetables</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Grilled Vegetable Panini</h3><span class="price">$11</span>
+                        </div>
+                        <p class="ingredients">Zucchini, bell pepper, goat cheese, pesto</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Spicy Tuna Tartare</h3><span class="price">$15</span>
+                        </div>
+                        <p class="ingredients">Ahi tuna, chili mayo, avocado, sesame</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Margherita Pizza</h3><span class="price">$13</span>
+                        </div>
+                        <p class="ingredients">Tomato, mozzarella, fresh basil, olive oil</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Beet & Goat Cheese</h3><span class="price">$12</span>
+                        </div>
+                        <p class="ingredients">Roasted beet, goat cheese, arugula, walnut vinaigrette</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Duck Confit</h3><span class="price">$23</span>
+                        </div>
+                        <p class="ingredients">Slow-cooked duck leg, orange glaze, spring greens</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Lobster Bisque</h3><span class="price">$17</span>
+                        </div>
+                        <p class="ingredients">Creamy lobster soup, brandy, chive</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>BBQ Pulled Pork</h3><span class="price">$13</span>
+                        </div>
+                        <p class="ingredients">Slow-cooked pork, smoky BBQ sauce, coleslaw</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Cajun Shrimp</h3><span class="price">$16</span>
+                        </div>
+                        <p class="ingredients">Spiced shrimp, garlic butter, saffron rice</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Spinach & Ricotta Ravioli</h3><span class="price">$14</span>
+                        </div>
+                        <p class="ingredients">Homemade ravioli, sage brown butter, parmesan</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Eggplant Parmigiana</h3><span class="price">$13</span>
+                        </div>
+                        <p class="ingredients">Breaded eggplant, tomato sauce, melted mozzarella</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Steak Frites</h3><span class="price">$26</span>
+                        </div>
+                        <p class="ingredients">Grilled sirloin, herb butter, crispy fries</p>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item-head">
+                            <h3>Chocolate Lava Cake</h3><span class="price">$9</span>
+                        </div>
+                        <p class="ingredients">Warm chocolate cake, molten center, vanilla gelato</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="chef">
+            <div class="container">
+                <h1>Our Chef</h1>
+                <div class="chef-slider">
+                    <div class="slide">
+                        <img src="gallery/chef-1.jpg" alt="">
+                        <div class="slide-content">
+                            <h2>John</h2>
+                            <h3>Junior Chef</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquam nobis saepe fuga similique dolores sed labore accusamus neque! Voluptatum, mollitia consequatur tempore hic sunt enim aspernatur ipsa exercitationem id est!</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="gallery/chef-2.jpg" alt="">
+                        <div class="slide-content">
+                            <h2>Andy</h2>
+                            <h3>Executive Chef</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquam nobis saepe fuga similique dolores sed labore accusamus neque! Voluptatum, mollitia consequatur tempore hic sunt enim aspernatur ipsa exercitationem id est!</p>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="gallery/chef-3.jpg" alt="">
+                        <div class="slide-content">
+                            <h2>Emily</h2>
+                            <h3>Senior Chef</h3>
+                            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquam nobis saepe fuga similique dolores sed labore accusamus neque! Voluptatum, mollitia consequatur tempore hic sunt enim aspernatur ipsa exercitationem id est!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Contact & Booking</h2>
+                <p>Have a question or want to book a table? Send us your details and we'll get back to you.</p>
+
+                <form class="contact-form" action="#" method="post" novalidate>
+                    <div class="form-grid">
+                        <label class="form-field">
+                            <span class="label">Name</span>
+                            <input type="text" name="name" placeholder="Your full name" required>
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label">Email</span>
+                            <input type="email" name="email" placeholder="you@example.com" required>
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label">Subject</span>
+                            <input type="text" name="subject" placeholder="Subject or request" required>
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label">Total People</span>
+                            <input type="number" name="people" min="1" max="20" placeholder="Number of guests" required>
+                        </label>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn">Send Request</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <!-- slick -->
+    <script type="text/javascript" src="//code.jquery.com/jquery-1.11.0.min.js"></script>
+    <script type="text/javascript" src="//code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+    <script src="slick-1.8.1/slick/slick.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.chef-slider').slick({
+                autoplay: true,
+                autoplaySpeed: 1000,
+            })
+        })
+    </script>
+
+    <!-- custom js -->
+    <script src="js/main.js"></script>
+</body>
+</html>
